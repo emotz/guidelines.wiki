@@ -3,6 +3,7 @@
 ```
 kladovka
 \_ .vscode
+\_ assets
 \_ e2e
  \\_ test
   \\\_ pageobjects
@@ -11,7 +12,13 @@ kladovka
  \\_ wdio.conf.js
 \_ frontend
  \\_ dist
+ \\_ static
+  \\\_ logo.png
+  \\\_ favicon.ico
  \\_ src
+  \\\_ templates
+   \\\\_ main.ejs
+   \\\\_ another.ejs
   \\\_ components
    \\\\_ kl-app.vue
    \\\\_ kl-app.js
@@ -48,6 +55,8 @@ Project should be split into *modules*, or *sub-projects*. Everything related to
 "Custom" directories (like `pageobjects`, `components` etc) should be more descriptive and in plural form.
 
 Generated files should go to the `dist` directory.
+
+`assets` should be a directory containing files uploaded by users (if any).
 
 ## tests
 
