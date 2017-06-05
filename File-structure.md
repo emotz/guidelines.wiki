@@ -2,44 +2,57 @@
 
 ```
 kladovka
-\_ .vscode
-\_ assets
-\_ e2e
- \\_ test
-  \\\_ pageobjects
-  \\\_ main.e2e.js
- \\_ .eslintrc.json
- \\_ wdio.conf.js
-\_ frontend
- \\_ dist
- \\_ static
-  \\\_ logo.png
-  \\\_ favicon.ico
- \\_ src
-  \\\_ templates
-   \\\\_ main.ejs
-   \\\\_ another.ejs
-  \\\_ components
-   \\\\_ kl-app.vue
-   \\\\_ kl-app.js
-  \\\_ index.html
-  \\\_ style.css
- \\_ doc
- \\_ webpack.config.js
- \\_ .eslintrc.json
-\_ backend
- \\_ src
-  \\\_ rest.js
- \\_ test
-  \\\_ url.rest
-\_ domain
- \\_ src
-  \\\_ db.async.proxy.js
- \\_ test
-  \\\_ db.async.test.js
-  \\\_ .eslintrc.json
-\_ .eslintrc.json
-\_ package.json
+├───.vscode
+|   └───settings.json
+|
+├───assets
+|   └───user_uploaded_file.jpg
+|
+├───e2e
+│   ├───test
+│   │   ├───pageobjects
+│   │   |   └───page.js
+│   │   └───main.e2e.js
+│   ├───.eslintrc.json
+│   └───wdio.conf.js
+|
+├───frontend
+│   ├───dist
+│   |   ├───bundle.js
+│   |   ├───index.html
+│   |   └───style.css
+│   ├───static
+│   |   ├───logo.png
+│   |   └───favicon.ico
+│   ├───src
+│   |   ├───templates
+│   |   |   ├───main.ejs
+│   |   |   └───another.ejs
+│   |   ├───components
+│   |   |   ├───kl-app.vue
+│   |   |   └───kl-app.js
+│   |   ├───index.html
+│   |   └───style.css
+│   ├───doc
+│   ├───webpack.config.js
+│   └───.eslintrc.json
+|
+├───backend
+│   ├───src
+│   |   └───rest.js
+│   └───test
+│       └───url.rest
+|
+├───domain
+│   ├───src
+│   |   └───db.async.proxy.js
+│   └───test
+│       ├───db.async.test.js
+│       └───.eslintrc.json
+|
+├───.eslintrc.json
+├───README.md
+└───package.json
 ```
 
 # Reasoning
@@ -48,6 +61,8 @@ kladovka
 
 Project should be split into *modules*, or *sub-projects*. Everything related to the domain layer should go to `domain` directory, everything related to the server-side should go to `backend` directory etc. End-to-end tests should be considered as another *module* as they are not bound to any other particular *module*; instead, they are for the entire application. 
 
+`assets` is a directory for user-uploaded files and also should be at the top level.
+
 ## sub-directories
 
 "Normal" directories (like `src`, `lib`, `test`, `doc` etc) should be in singular form and written exactly as in [npm package.json documentation](https://docs.npmjs.com/files/package.json#directories).
@@ -55,8 +70,6 @@ Project should be split into *modules*, or *sub-projects*. Everything related to
 "Custom" directories (like `pageobjects`, `components` etc) should be more descriptive and in plural form.
 
 Generated files should go to the `dist` directory.
-
-`assets` should be a directory containing files uploaded by users (if any).
 
 ## tests
 
