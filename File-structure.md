@@ -38,6 +38,8 @@ kladovka
 │   └───.eslintrc.json
 |
 ├───backend
+|   ├───migrations
+|   |   └───001_init_db.js
 │   ├───src
 │   |   └───rest.js
 │   └───test
