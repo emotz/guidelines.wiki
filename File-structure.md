@@ -12,8 +12,8 @@ kladovka
 │   ├───test
 │   │   ├───pageobjects
 │   │   |   └───page.js
-│   │   └───main.e2e.js
-│   ├───.eslintrc.json
+│   │   ├───main.e2e.js
+│   |   └───.eslintrc.json
 │   └───wdio.conf.js
 |
 ├───frontend
@@ -32,10 +32,10 @@ kladovka
 │   |   |   ├───kl-app.vue
 │   |   |   └───kl-app.js
 │   |   ├───index.html
-│   |   └───style.css
+│   |   ├───style.css
+│   |   └───.eslintrc.json
 │   ├───doc
-│   ├───webpack.config.js
-│   └───.eslintrc.json
+│   └───webpack.config.js
 |
 ├───backend
 |   ├───migrations
