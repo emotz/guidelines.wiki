@@ -98,7 +98,26 @@ License should be MIT. Usage of globally installed packages and utilities is dis
 
 `node_modules` and generated (compiled) files (like `dist` or `lib`) should be hidden from VSCode for cleaner view on the sources.
 
-#### Example `.vscode/settings.json`
+#### Example `.vscode/settings.json` for javascript project
+
+```json
+{
+    "markdownlint.config": {
+        "MD013": false,
+        "MD041": false,
+        "MD029": false
+    },
+    "files.exclude": {
+        ".git": true,
+        ".vscode/chrome": true,
+        "node_modules": true,
+        ".vagrant": true,
+        "**/dist": true
+    }
+}
+```
+
+#### Example `.vscode/settings.json` for typescript project
 
 ```json
 {
