@@ -53,6 +53,8 @@ kladovka
 │       └───.eslintrc.json
 |
 ├───.eslintrc.json
+├───.eslintignore
+├───.gitignore
 ├───README.md
 └───package.json
 ```
@@ -186,3 +188,7 @@ There should be an `.eslintrc.json` in the root of project applying settings whi
     }
 }
 ```
+
+## `.eslintignore`
+
+Should be a single file in the root of the project ([detailed reasoning](https://github.com/emotz/kladovka/issues/38)).
