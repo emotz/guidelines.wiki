@@ -16,3 +16,10 @@ DevOps is a somewhat vague term to describe processes to simplify and automate t
 
 - [Heroku](https://www.heroku.com/) seems like an interesting choice for deployment, as it seems to support modern techniques for automated testing and deployment.
 
+# Docker
+http://tech.osteel.me/posts/2015/12/18/from-vagrant-to-docker-how-to-use-docker-for-local-web-development.html
+http://tech.osteel.me/posts/2017/01/15/how-to-use-docker-for-local-web-development-an-update.html
+https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
+https://habrahabr.ru/post/322440/
+https://devcenter.heroku.com/articles/local-development-with-docker-compose
+https://github.com/leonidas/e2e-ui-testing
