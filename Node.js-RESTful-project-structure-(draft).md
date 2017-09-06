@@ -24,22 +24,28 @@ Separate Docker images for frontend, backend, e2e.
 In order to run lint checks, we need:
 - build frontend
 - build backend
+
 What should we actually need: 
 - just eslint
+
 
 In order to run Karma unit tests, we need:
 - build frontend
 - build e2e
 - pull selenium image
+
 What should we actually need: 
 - build frontend 
 - pull headless chrome
 
+
 In order to run backend unit tests (which we currently don't have), we need:
 - build frontend
 - build backend
+
 What should we actually need: 
 - build backend
+
 
 In order to run e2e tests, we need:
 - build frontend
@@ -47,8 +53,10 @@ In order to run e2e tests, we need:
 - build e2e
 - pull selenium image
 - pull postgres image
+
 What should we actually need: 
 - exactly that
+
 
 In order to run REST API tests, we need:
 - build frontend
@@ -56,6 +64,7 @@ In order to run REST API tests, we need:
 - build e2e
 - pull selenium image
 - pull postgres image
+
 What should we actually need:
 - build backend
 - mocha, axios
