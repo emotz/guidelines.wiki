@@ -19,7 +19,7 @@
 
 ## How
 
-Separate Docker images for frontend, backend, e2e.
+Separated Docker images for frontend, backend, e2e.
 
 ***
 
@@ -76,7 +76,7 @@ What should we actually need:
 - mocha, axios
 - pull postgres image
 
-## Issues
+## Other Issues
 
 - Adding/removing any npm module from subproject requires complete redownload of all npm modules for that subproject
 - If 2 or more subprojects require same npm module, it gets downloaded 2 or more times (for each subproject separately)
