@@ -61,7 +61,8 @@ What should we actually need:
 - mocha, axios
 - pull postgres image
 
-Other issues:
+## Issues
+
 - Adding/removing any npm module from subproject requires complete redownload of all npm modules for that subproject
 - If 2 or more subprojects require same npm module, it gets downloaded 2 or more times (for each subproject separately)
 - Webpack build in frontend image gets completely ignored in the frontend container and has to be built separately - can often lead to frustrating behavior in dev environment
