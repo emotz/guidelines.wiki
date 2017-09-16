@@ -18,8 +18,16 @@ DevOps is a somewhat vague term to describe processes to simplify and automate t
 
 # Docker
 http://tech.osteel.me/posts/2015/12/18/from-vagrant-to-docker-how-to-use-docker-for-local-web-development.html
+
 http://tech.osteel.me/posts/2017/01/15/how-to-use-docker-for-local-web-development-an-update.html
+
 https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
+
 https://habrahabr.ru/post/322440/
+
 https://devcenter.heroku.com/articles/local-development-with-docker-compose
+
 https://github.com/leonidas/e2e-ui-testing
+
+Fork of Docker where bind dir mounting is enabled for the build stage
+https://github.com/resin-io/docker/commit/9d155107b06c7f96a8951cbbc18287eeab8f60cc
